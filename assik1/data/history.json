@@ -1,0 +1,19 @@
+[
+  {
+    "id": "00f0e5ed-5122-4284-8d86-996fa486a077",
+    "input": {
+      "totalSessions": 132,
+      "attendedSessions": 12,
+      "excusedAbsences": 1
+    },
+    "result": {
+      "attendancePercent": 9.2,
+      "status": "not eligible",
+      "countedSessions": 131,
+      "unexcusedAbsences": 119,
+      "maxAllowedAbsences": 39,
+      "canMissMore": 0
+    },
+    "createdAt": "2026-12-16T22:49:23.838Z"
+  }
+]

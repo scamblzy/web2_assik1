@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attendance Calculator</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-header"><a href="/">Attendance Calculator</a><a href="/about">About</a></header>
+<main>
+<h1>Attendance and eligibility</h1>
+<p>A student needs at least 70% attendance. Below 75% is "at risk".</p>
+{{errorSummary}}
+<form method="post" action="/calculate">
+  <div class="field">
+    <label for="totalSessions">Total sessions</label>
+    <input class="{{cls_totalSessions}}" type="number" id="totalSessions" name="totalSessions" value="{{totalSessions}}" required min="1" max="500" step="1" inputmode="numeric">
+    {{error_totalSessions}}
+  </div>
+  <div class="field">
+    <label for="attendedSessions">Attended sessions</label>
+    <input class="{{cls_attendedSessions}}" type="number" id="attendedSessions" name="attendedSessions" value="{{attendedSessions}}" required min="0" max="500" step="1" inputmode="numeric">
+    {{error_attendedSessions}}
+  </div>
+  <div class="field">
+    <label for="excusedAbsences">Excused absences</label>
+    <input class="{{cls_excusedAbsences}}" type="number" id="excusedAbsences" name="excusedAbsences" value="{{excusedAbsences}}" required min="0" max="499" step="1" inputmode="numeric">
+    {{error_excusedAbsences}}
+  </div>
+  <button type="submit" class="button">Calculate</button>
+</form>
+</main>
+{{footer}}
+</body>
+</html>
